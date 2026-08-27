@@ -625,8 +625,26 @@ a {
 }
 
 .pdf-export-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.3rem;
+}
+
+.pdf-export-container > button {
+  min-width: 0;
+  margin: 0;
+  padding: 0 0.8rem;
+}
+
+.foundry-export-container {
   display: flex;
-  flex-flow: row;
+  margin-top: 0.3rem;
+}
+
+.foundry-export-container > button {
+  width: 100%;
+  margin: 0;
+  padding: 0 0.8rem;
 }
 
 .character-top-container,
