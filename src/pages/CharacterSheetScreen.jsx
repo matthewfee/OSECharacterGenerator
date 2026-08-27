@@ -3,6 +3,7 @@ import CharacterSheet from '../containers/character/CharacterSheet'
 import { Trans } from 'react-i18next'
 import PropTypes from 'prop-types'
 import PDFExport from '../containers/character/PDFExport'
+import FoundryExport from '../containers/character/FoundryExport'
 
 export default function CharacterSheetScreen(props) {
   const {
@@ -32,16 +33,29 @@ export default function CharacterSheetScreen(props) {
       ></CharacterSheet>
 
       <div className='button-container'>
-        <h3 className='header-default header-pdf'>Export to PDF</h3>
+        <h3 className='header-default header-pdf'>Export Character</h3>
 
-        <PDFExport
-          character={character}
-          characterStatistics={characterStatistics}
-          characterClass={characterClass}
-          characterEquipment={characterEquipment}
-          characterModifiers={characterModifiers}
-          abilityScores={abilityScores}
-        ></PDFExport>
+        <div className='pdf-export-container'>
+          <PDFExport
+            character={character}
+            characterStatistics={characterStatistics}
+            characterClass={characterClass}
+            characterEquipment={characterEquipment}
+            characterModifiers={characterModifiers}
+            abilityScores={abilityScores}
+          ></PDFExport>
+        </div>
+
+        <div className='foundry-export-container'>
+          <FoundryExport
+            character={character}
+            characterStatistics={characterStatistics}
+            characterClass={characterClass}
+            characterEquipment={characterEquipment}
+            characterModifiers={characterModifiers}
+            abilityScores={abilityScores}
+          ></FoundryExport>
+        </div>
 
         <h3 className='header-default header-pdf'>Navigation</h3>
 

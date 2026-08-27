@@ -323,13 +323,13 @@ export default function PDFExport(props) {
   }
 
   return (
-    <div className='pdf-export-container'>
+    <>
       <button onClick={() => fillForm()}>Purist</button>
 
       <button onClick={() => fillFormDAC()}>Purist (DAC)</button>
 
       <button onClick={() => fillFormUnderground()}>Underground</button>
-    </div>
+    </>
   )
 }
 
